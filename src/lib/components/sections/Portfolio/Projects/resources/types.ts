@@ -31,4 +31,4 @@ type Reel_GIF = {
 	src: string;
 };
 
-export type ProjectName = 'ARCHIVS' | 'DiligentlyAI' | 'HALite' | 'Tasque';
+export type ProjectName = 'DiligentlyAI' | 'HALite' | 'Tasque';

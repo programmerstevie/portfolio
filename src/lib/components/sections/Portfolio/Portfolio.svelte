@@ -8,7 +8,7 @@
 	import type { PortfolioProjectData, ProjectName } from './Projects/resources/types';
 	import ReelModal from './ReelModal.svelte';
 
-	const projectOrder: ProjectName[] = ['DiligentlyAI', 'ARCHIVS', 'HALite', 'Tasque'];
+	const projectOrder: ProjectName[] = ['DiligentlyAI', 'HALite', 'Tasque'];
 
 	let reelModalOpen = false;
 	let reelModalProjectData: PortfolioProjectData | null = null;
