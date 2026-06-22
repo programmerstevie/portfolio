@@ -3,7 +3,6 @@
 	import LandingBackground from './LandingBackground.svelte';
 	import NavBar from './NavBar.svelte';
 	import TechStack from './TechStack.svelte';
-  import portrait from '$lib/assets/steven/portrait-landing.png';
 </script>
 
 <div class="main-landing">
@@ -28,7 +27,7 @@
 				</section>
         <section class="hero-portrait-side">
           <div class="hero-portrait-oval"/>
-          <img src={portrait} alt="Steven" />
+          <div class="hero-portrait-square"/>
         </section>
 			</div>
 		</div>
@@ -95,26 +94,33 @@
       position: relative;
 
       .hero-portrait-oval {
-        width: 366px;
-        height: 476px;
+        width: 200px;
+        // height: 476px;
+        height: 200px;
         border-radius: 181px;
         // background-color: var(--color-pf-primary);
         // margin-right: 31px;
         margin-top: 28px;
         border-color: var(--color-pf-primary);
-        border-width: 5px;
+        border-width: 10px;
         border-style: solid;
         animation: oval 3s ease-in-out infinite alternate;
       }
 
-      img {
-        width: 366px;
-        height: 476px;
-        border-radius: 181px;
-        object-fit: cover;
+      .hero-portrait-square {
+        width: 183px;
+        // height: 476px;
+        height: 183px;
+
+        border-radius: 30px;
+        // background-color: var(--color-pf-primary);
+        // margin-right: 31px;
+        border-color: var(--color-pf-primary);
+        border-width: 10px;
+        border-style: solid;
         position: absolute;
-        top: 0;
-        right: 31px;
+        top: 183px;
+        right: 100px;
         animation: oval ease-in-out infinite alternate;
         animation-duration: 3s;
         animation-delay: .5s;
