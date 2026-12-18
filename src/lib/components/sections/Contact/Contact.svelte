@@ -4,7 +4,7 @@
 	import resume_url from './resume';
 	import socials_data, { SocialType } from './socials_data';
 
-	const socials: SocialType[] = [SocialType.INSTAGRAM,  SocialType.LINKEDIN, SocialType.GITHUB];
+	const socials: SocialType[] = [SocialType.LINKEDIN, SocialType.GITHUB];
 </script>
 
 <footer>
@@ -41,7 +41,7 @@
 			height: 100%;
 			display: flex;
 			justify-content: space-between;
-      align-items: center;
+			align-items: center;
 
 			ul.socials-links {
 				display: flex;
@@ -59,13 +59,13 @@
 			}
 
 			a.resume-link {
-        text-decoration: underline;
-        text-transform: uppercase;
-        font-size: 40px;
-        font-weight: 700;
-        color: var(--color-pf-primary);
-        text-decoration-thickness: 2px;
-        text-underline-offset: 4px;
+				text-decoration: underline;
+				text-transform: uppercase;
+				font-size: 40px;
+				font-weight: 700;
+				color: var(--color-pf-primary);
+				text-decoration-thickness: 2px;
+				text-underline-offset: 4px;
 			}
 		}
 	}

@@ -23,8 +23,9 @@
 	<ComingSoon />
 </div>
 
-<style lang="scss">
-	@media (max-width: 1200px) {
+<style>
+	/*
+    @media (max-width: 1200px) {
 		.desktop-view {
 			display: none;
 		}
@@ -37,4 +38,5 @@
 			display: none;
 		}
 	}
+    */
 </style>

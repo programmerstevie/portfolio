@@ -27,7 +27,7 @@
 		text-transform: uppercase;
 		font-weight: 700;
 		font-size: 15px;
-		font-family: 'Roboto' sans-serif;
+		font-family: 'Roboto', sans-serif;
 	}
 
 	div:hover {
